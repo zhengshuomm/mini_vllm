@@ -1,0 +1,9 @@
+mini_vllm — companion code for "Understanding & Building vLLM From Scratch" by Alan Haverford
+Copyright 2026 Alan Haverford
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+mini_vllm is an independent, simplified re-implementation of ideas from the vLLM project
+(https://github.com/vllm-project/vllm, Copyright the vLLM project contributors, Apache License 2.0).
+Class and method names follow vLLM V1 so that the two code bases can be read side by side.
+This project is not affiliated with or endorsed by the vLLM project.

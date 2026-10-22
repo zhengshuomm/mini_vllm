@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini_vllm"
+version = "0.1.0"
+description = "A ~1,000-line, CPU-only, pure-PyTorch re-implementation of the vLLM V1 serving core (companion code for Understanding & Building vLLM From Scratch)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [
+  {name = "Alan Haverford"}
+]
+dependencies = [
+  "torch>=2.0.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mini_vllm*"]
