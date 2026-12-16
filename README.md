@@ -1,6 +1,9 @@
 # mini_vllm
 
-Companion code for **Understanding & Building vLLM From Scratch** / **《从零手搓与吃透 vLLM》** (Alan Haverford).
+Companion code for [**Understanding & Building vLLM From Scratch**](https://leanpub.com/vllm-from-scratch) / **《从零手搓与吃透 vLLM》** by Alan Haverford (426 pp · full-color diagrams, hand derivations & runnable PyTorch labs).
+
+> **Book & Free Sample:** Download the free 26-page sample PDF or get the full 426-page ebook on Leanpub: [**Understanding & Building vLLM From Scratch**](https://leanpub.com/vllm-from-scratch).
+> Want the complete stack (Inference + RL Post-Training + 5D Distributed Training, 1,136 pages total)? See the [**LLM Systems From Scratch: Complete 3-Book Trilogy Bundle**](https://leanpub.com/b/llm-systems-from-scratch) (save 25%–33% vs. buying individually).
 
 ```bash
 git clone https://github.com/zhengshuomm/mini_vllm.git && cd mini_vllm
@@ -91,3 +94,18 @@ and forced preemption.
   at the end of `schedule()`.
 * One block per hash in `cached_block_hash_to_block` (vLLM tolerates duplicates); no reserved null
   block; speculative decoding is demonstrated standalone (Lab 7), not wired into the scheduler.
+
+---
+
+## The *LLM Systems From Scratch* Trilogy
+
+All three books follow the same first-principles engineering style: architecture diagrams, hand-worked byte/memory calculations, and source-level walkthroughs.
+
+| Book | Scope | Length & Formats | Links |
+|---|---|---|---|
+| **1. Understanding & Building vLLM From Scratch** | KV cache roofline math, continuous batching, vLLM V1 scheduler, PagedAttention blocks & Triton/CUDA kernels, prefix caching, chunked prefill, disaggregated serving, speculative & guided decoding, CUDA Graphs, quantization, hybrid KV cache | 426 pp · PDF + `mini_vllm` code | [Leanpub (Free 26p Sample)](https://leanpub.com/vllm-from-scratch) · [Code](https://github.com/zhengshuomm/mini_vllm) |
+| **2. verl From Scratch** | PPO, GAE, GRPO, Dr. GRPO, RLOO, DAPO & KL estimators, HybridFlow DataProto & Ray workers, verl v0.9.1 source walkthrough, vLLM/SGLang hybrid rollouts, FSDP2/Megatron, multi-turn AgentLoop & RL diagnostics | 331 pp · PDF + EPUB + `mini_verl` code | [Leanpub (Free Sample)](https://leanpub.com/verl-from-scratch) · [Code](https://github.com/zhengshuomm/min_verl) |
+| **3. Mastering LLM Model Parallelism From Scratch** | 16P AdamW & activation memory anatomy, 6 NCCL collectives, ZeRO-1/2/3 & PyTorch FSDP2, Megatron TP/SP, Context Parallelism & Ring Attention, GPipe/1F1B/Zero-Bubble/DualPipe, MoE EP, Llama-3 405B & DeepSeek-V3 671B case studies | 379 pp · PDF | [Leanpub (Free 26p Sample)](https://leanpub.com/llm-model-parallelism-from-scratch) |
+| **Complete 3-Book Trilogy Bundle** | All 3 books (1,136 pages) + `mini_vllm` & `mini_verl` companion code — **25%–33% off** | 1,136 pp · PDF + EPUB + Code | [**Get the Trilogy Bundle on Leanpub**](https://leanpub.com/b/llm-systems-from-scratch) |
+
+*Independent engineering works by Alan Haverford; not affiliated with or endorsed by the vLLM project, the verl project, ByteDance Seed, NVIDIA, Meta, DeepSeek, or PyTorch.*
