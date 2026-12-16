@@ -108,4 +108,6 @@ All three books follow the same first-principles engineering style: architecture
 | **3. Mastering LLM Model Parallelism From Scratch** | 16P AdamW & activation memory anatomy, 6 NCCL collectives, ZeRO-1/2/3 & PyTorch FSDP2, Megatron TP/SP, Context Parallelism & Ring Attention, GPipe/1F1B/Zero-Bubble/DualPipe, MoE EP, Llama-3 405B & DeepSeek-V3 671B case studies | 379 pp · PDF | [Leanpub (Free 26p Sample)](https://leanpub.com/llm-model-parallelism-from-scratch) |
 | **Complete 3-Book Trilogy Bundle** | All 3 books (1,136 pages) + `mini_vllm` & `mini_verl` companion code — **25%–33% off** | 1,136 pp · PDF + EPUB + Code | [**Get the Trilogy Bundle on Leanpub**](https://leanpub.com/b/llm-systems-from-scratch) |
 
+Looking for foundational GPU/CUDA & distributed-systems textbooks to pair with this repo (PMPP 4th Ed, DDIA, Systems Performance, AI Engineering)? See the [**2026 LLM Systems & GPU Engineering Reading List**](https://testprep-toolkit.vercel.app/llm-systems-reading-list.html).
+
 *Independent engineering works by Alan Haverford; not affiliated with or endorsed by the vLLM project, the verl project, ByteDance Seed, NVIDIA, Meta, DeepSeek, or PyTorch.*
